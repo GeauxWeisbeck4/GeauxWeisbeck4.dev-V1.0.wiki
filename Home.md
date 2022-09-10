@@ -1,3 +1,9 @@
-Welcome to the GeauxWeisbeck4.dev wiki!
+# [GeauxWeisbeck4.dev](https://github.com/geauxweisbeck4/Geauxweisbeck4.dev) Version 2 Wiki
 
-Here you will find everything about the creation of my personal webpage that advertises my services as a full stack web developer. This is a work in progress that I will get to within the next couple of hours or days, but I am finishing a project for my Section4 Innovation Sprint, which is $1,000 course and takes precedence over the details. So I will be back to work on this shortly, thank you!
+## Getting Started
+
+Get started
+
+## Table of Contents
+
+1. Creating the Site
